@@ -1,0 +1,67 @@
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #010f0d;
+    color: #fff;
+    font-family: "Times New Roman", serif;
+    border: 2px solid #dd1a1a;
+}
+
+h1 {
+    color: #fff;
+    text-align: center;
+}
+
+.form-container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #dd1a1a;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-container input{
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 5px;;
+}
+
+.form-container button {
+    padding: 10px;
+    background-color: #010f0d;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.song-list {
+    border: 1px solid #fff;
+    padding: 10px;
+    background-color: #dd1a1a;
+}
+
+.song-list h2 {
+    text-align: center;
+}
+
+.delete-btn {
+    background-color: #fff;
+    color: #f0350b;
+    font-weight: bold;
+}
+
+.song-block{
+    border: 1px solid #fff;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
