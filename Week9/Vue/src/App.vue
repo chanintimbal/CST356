@@ -125,7 +125,7 @@ onMounted(loadMusic);
         </form>
     </div>
 
-    <p>{{ message }}</p>
+    <p class="song-saved">{{ message }}</p>
 
     <div class="song-list">
         <h2>My Songs</h2>
